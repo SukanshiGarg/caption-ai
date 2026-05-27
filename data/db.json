@@ -1,0 +1,213 @@
+{
+  "users": [
+    {
+      "id": "user_bc8526c7-65c3-4ac8-b45c-90a109ada15b",
+      "email": "doctor1771572106@example.com",
+      "passwordHash": "a3592017325387fd5704e06a68dae11e:80ef8330acbc82e9174abb63b97969749133af559948dffe0ad86a94f64114ac",
+      "subscriptionTier": "free",
+      "createdAt": "2026-05-18T14:35:51.264Z"
+    },
+    {
+      "id": "user_a0fb7e58-cba9-4724-8b55-9c410fd2a082",
+      "email": "doctor@example.com",
+      "passwordHash": "b656ccc6f608fd37546e8c2b279c8319:7b2701b59b04860b88e41707b1c31c9b2ec939a4cca8cd0e9bf10eb185ff2073",
+      "subscriptionTier": "free",
+      "createdAt": "2026-05-18T14:41:35.482Z"
+    }
+  ],
+  "practices": [
+    {
+      "id": "practice_bdf96c56-08b9-4fa1-bb98-0e5dd525da1d",
+      "userId": "user_bc8526c7-65c3-4ac8-b45c-90a109ada15b",
+      "practiceName": "Brightline Dental Studio",
+      "specialty": "Dentistry",
+      "location": "Austin, TX",
+      "tone": "Friendly",
+      "topics": "whitening, Invisalign, patient tips",
+      "voiceSample": "We keep dentistry simple and honest. Patients deserve clear plans and calm visits.",
+      "createdAt": "2026-05-18T14:35:51.271Z",
+      "updatedAt": "2026-05-18T14:35:51.298Z"
+    },
+    {
+      "id": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "userId": "user_a0fb7e58-cba9-4724-8b55-9c410fd2a082",
+      "practiceName": "Brightline Dental Studio",
+      "specialty": "Dentistry",
+      "location": "Austin, TX",
+      "tone": "Friendly",
+      "topics": "whitening, Invisalign, patient tips, smile makeovers, prevention",
+      "voiceSample": "We like to keep dental care simple and honest. Most patients do not need a lecture; they need a clear plan, a calm team, and a little encouragement. We always explain the why behind treatment so you can make confident decisions about your smile.",
+      "createdAt": "2026-05-18T14:41:35.483Z",
+      "updatedAt": "2026-05-18T14:42:07.861Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_791491f5-e5f9-494a-8412-6557b5ad6b3a",
+      "practiceId": "practice_bdf96c56-08b9-4fa1-bb98-0e5dd525da1d",
+      "content": "June whitening promo for weddings and graduation photos. Mention sensitivity checks first.",
+      "createdAt": "2026-05-18T14:35:51.305Z"
+    },
+    {
+      "id": "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "June whitening promo starts next week. Good for patients with weddings, graduations, and summer photos. Mention that we check sensitivity history first.",
+      "createdAt": "2026-05-18T14:41:55.245Z"
+    },
+    {
+      "id": "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "Patient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.",
+      "createdAt": "2026-05-18T14:41:55.259Z"
+    }
+  ],
+  "captions": [
+    {
+      "id": "caption_23f582ab-bb3b-40a2-ba88-654341f14be8",
+      "practiceId": "practice_bdf96c56-08b9-4fa1-bb98-0e5dd525da1d",
+      "content": "June whitening promo has been coming up a lot at Brightline Dental Studio.\n\nJune whitening promo for weddings and graduation photos. Mention sensitivity checks first.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nHave a question? Send it our way and we will help you sort out the next step in Austin, TX.\n\n#Dentistry #AustinTX #June #PatientCare",
+      "status": "scheduled",
+      "topic": "June whitening promo",
+      "noteIds": [
+        "note_791491f5-e5f9-494a-8412-6557b5ad6b3a"
+      ],
+      "createdAt": "2026-05-18T14:35:51.314Z",
+      "scheduledAt": "2026-05-19T20:05:51.3289443+05:30",
+      "scheduledAccount": "instagram-main",
+      "postizPostId": "postiz_demo_e852a320-2c6c-48e5-afbf-e103be09dab6",
+      "updatedAt": "2026-05-18T14:35:51.329Z"
+    },
+    {
+      "id": "caption_15944474-5783-4454-8710-24d7b73c5bed",
+      "practiceId": "practice_bdf96c56-08b9-4fa1-bb98-0e5dd525da1d",
+      "content": "A quick note from Brightline Dental Studio about June whitening promo.\n\nJune whitening promo for weddings and graduation photos. Mention sensitivity checks first.\n\nWe want you to feel informed before you make any decision about your care.\n\nSmall questions are welcome here. That is usually where the best care starts.\n\n#Dentistry #AustinTX #June #PatientCare",
+      "status": "draft",
+      "topic": "June whitening promo",
+      "noteIds": [
+        "note_791491f5-e5f9-494a-8412-6557b5ad6b3a"
+      ],
+      "createdAt": "2026-05-18T14:35:51.314Z"
+    },
+    {
+      "id": "caption_5934cac4-7b7a-40d9-96f4-ebde70127475",
+      "practiceId": "practice_bdf96c56-08b9-4fa1-bb98-0e5dd525da1d",
+      "content": "Patients have been asking us about June whitening promo, so here is the honest version.\n\nJune whitening promo for weddings and graduation photos. Mention sensitivity checks first.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nIf this sounds like something you have wondered about, bring it up at your next visit.\n\n#Dentistry #AustinTX #June #PatientCare",
+      "status": "draft",
+      "topic": "June whitening promo",
+      "noteIds": [
+        "note_791491f5-e5f9-494a-8412-6557b5ad6b3a"
+      ],
+      "createdAt": "2026-05-18T14:35:51.314Z"
+    },
+    {
+      "id": "caption_58741425-93de-4d3c-97f3-c36133ec4cd6",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "whitening teeth promo has been coming up a lot at Brightline Dental Studio.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nHave a question? Send it our way and we will help you sort out the next step in Austin, TX.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "whitening teeth promo",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:42:22.830Z"
+    },
+    {
+      "id": "caption_59b2db09-67a3-4b71-bc58-e5ae174dcdb0",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "A quick note from Brightline Dental Studio about whitening teeth promo.\n\nJune whitening promo starts next week. Good for patients with weddings, graduations, and summer photos. Mention that we check sensitivity history first.\n\nWe want you to feel informed before you make any decision about your care.\n\nSmall questions are welcome here. That is usually where the best care starts.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "whitening teeth promo",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:42:22.830Z"
+    },
+    {
+      "id": "caption_f769c4b6-efe5-4138-918f-cad445cf9878",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "Patients have been asking us about whitening teeth promo, so here is the honest version.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nIf this sounds like something you have wondered about, bring it up at your next visit.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "whitening teeth promo",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:42:22.830Z"
+    },
+    {
+      "id": "caption_5f5a294e-8856-4ab1-934e-1a00d91d1c9b",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "Dance party has been coming up a lot at Brightline Dental Studio.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nHave a question? Send it our way and we will help you sort out the next step in Austin, TX.\n\n#Dentistry #AustinTX #Dance #PatientCare",
+      "status": "draft",
+      "topic": "Dance party",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:43:26.302Z"
+    },
+    {
+      "id": "caption_53fa34a4-74b8-4923-a113-98b206f973e8",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "A quick note from Brightline Dental Studio about Dance party.\n\nJune whitening promo starts next week. Good for patients with weddings, graduations, and summer photos. Mention that we check sensitivity history first.\n\nWe want you to feel informed before you make any decision about your care.\n\nSmall questions are welcome here. That is usually where the best care starts.\n\n#Dentistry #AustinTX #Dance #PatientCare",
+      "status": "draft",
+      "topic": "Dance party",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:43:26.302Z"
+    },
+    {
+      "id": "caption_d0e69d16-965b-4ffc-916c-b9a9d085f466",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "Patients have been asking us about Dance party, so here is the honest version.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nIf this sounds like something you have wondered about, bring it up at your next visit.\n\n#Dentistry #AustinTX #Dance #PatientCare",
+      "status": "draft",
+      "topic": "Dance party",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:43:26.302Z"
+    },
+    {
+      "id": "caption_d506dfe5-29ce-4626-99c2-e659c7f56514",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "whitening has been coming up a lot at Brightline Dental Studio.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nHave a question? Send it our way and we will help you sort out the next step in Austin, TX.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:51:07.706Z"
+    },
+    {
+      "id": "caption_cc4235f5-e553-4447-bd13-f5986fc73448",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "A quick note from Brightline Dental Studio about whitening.\n\nJune whitening promo starts next week. Good for patients with weddings, graduations, and summer photos. Mention that we check sensitivity history first.\n\nWe want you to feel informed before you make any decision about your care.\n\nSmall questions are welcome here. That is usually where the best care starts.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:51:07.706Z"
+    },
+    {
+      "id": "caption_c16b7c52-6d11-44ff-a724-5ba8956b54d8",
+      "practiceId": "practice_8bd8d2ab-15ef-4dd0-8e08-3adfb5a4ddf8",
+      "content": "Patients have been asking us about whitening, so here is the honest version.\n\nPatient asked if Invisalign can work for a front tooth gap before engagement photos. We talked about timing, trays, and keeping expectations realistic.\n\nNo pressure, no lecture, just a clear next step when you are ready.\n\nIf this sounds like something you have wondered about, bring it up at your next visit.\n\n#Dentistry #AustinTX #whitening #PatientCare",
+      "status": "draft",
+      "topic": "",
+      "noteIds": [
+        "note_fa0f62f7-5abc-4bf3-b6d8-ec24659f2a09",
+        "note_8ce2bf05-0b88-4ddf-aa29-305205c6481d"
+      ],
+      "createdAt": "2026-05-18T14:51:07.706Z"
+    }
+  ],
+  "postizCredentials": [],
+  "postizAccounts": []
+}

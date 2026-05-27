@@ -1,0 +1,65 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PracticeTone {
+  FRIENDLY
+  PROFESSIONAL
+  FUN
+}
+
+enum CaptionStatus {
+  DRAFT
+  SCHEDULED
+}
+
+model PracticeProfile {
+  id             String       @id @default(cuid())
+  userId         String       @unique
+  practiceName   String
+  specialty      String
+  location       String
+  contentPillars String[]
+  tone           PracticeTone @default(FRIENDLY)
+  voiceSample    String       @db.Text
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@index([userId])
+}
+
+model KnowledgeBankNote {
+  id        String   @id @default(cuid())
+  userId    String
+  content   String   @db.Text
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model CaptionDraft {
+  id           String        @id @default(cuid())
+  userId       String
+  text         String        @db.Text
+  status       CaptionStatus @default(DRAFT)
+  scheduledFor DateTime?
+  postId       String?
+  createdAt    DateTime      @default(now())
+
+  @@index([userId, status, createdAt])
+}
+
+model Settings {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  postizApiKey String?  @db.Text
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([userId])
+}

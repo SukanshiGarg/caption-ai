@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CaptionAI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">CA</div>
+          <div>
+            <strong>CaptionAI</strong>
+            <span>Practice captions</span>
+          </div>
+        </div>
+        <nav class="nav">
+          <button class="nav-item active" data-view="dashboard">Dashboard</button>
+          <button class="nav-item" data-view="profile">Profile</button>
+          <button class="nav-item" data-view="knowledge">Knowledge</button>
+          <button class="nav-item" data-view="captions">Captions</button>
+          <button class="nav-item" data-view="settings">Settings</button>
+        </nav>
+        <div class="sidebar-card">
+          <span>Voice readiness</span>
+          <strong id="voiceScore">0%</strong>
+          <div class="meter"><span id="voiceMeter"></span></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Medical and dental social posts</p>
+            <h1 id="viewTitle">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <span id="authStatus" class="status-pill">Offline</span>
+            <button id="seedDemo" class="secondary-button">Load sample practice</button>
+            <button id="logoutButton" class="secondary-button" type="button">Log out</button>
+          </div>
+        </header>
+
+        <section id="authGate" class="panel auth-panel">
+          <div>
+            <p class="eyebrow">Account</p>
+            <h2>Sign in to CaptionAI</h2>
+          </div>
+          <form id="authForm" class="form auth-form">
+            <label>
+              Email
+              <input id="authEmail" type="email" value="doctor@example.com" autocomplete="email" />
+            </label>
+            <label>
+              Password
+              <input id="authPassword" type="password" value="password123" autocomplete="current-password" />
+            </label>
+            <div class="form-actions">
+              <button id="loginButton" class="primary-button" type="submit">Log in</button>
+              <button id="signupButton" class="secondary-button" type="button">Create account</button>
+              <span id="authMessage" class="save-state"></span>
+            </div>
+          </form>
+        </section>
+
+        <section id="dashboard" class="view active">
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span>Drafts</span>
+              <strong id="draftCount">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>Scheduled</span>
+              <strong id="scheduledCount">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>Knowledge notes</span>
+              <strong id="noteCount">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>Practice tone</span>
+              <strong id="toneStat">Unset</strong>
+            </article>
+          </div>
+
+          <div class="workspace-grid">
+            <section class="panel generate-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">Generate</p>
+                  <h2>New captions</h2>
+                </div>
+                <span id="contextBadge" class="status-pill">0 notes ready</span>
+              </div>
+              <form id="generateForm" class="form compact-form">
+                <label>
+                  Topic
+                  <input id="generateTopic" type="text" placeholder="June whitening promo, patient question..." />
+                </label>
+                <label>
+                  Count
+                  <select id="generateCount">
+                    <option value="1">1 caption</option>
+                    <option value="3" selected>3 captions</option>
+                    <option value="5">5 captions</option>
+                    <option value="10">10 captions</option>
+                  </select>
+                </label>
+                <button class="primary-button" type="submit">Generate drafts</button>
+              </form>
+            </section>
+
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">Knowledge bank</p>
+                  <h2>Quick note</h2>
+                </div>
+              </div>
+              <form id="quickNoteForm" class="form">
+                <textarea id="quickNote" rows="6" placeholder="Patient asked whether Invisalign works before a wedding. Mention confidence, photos, and timeline expectations."></textarea>
+                <button class="secondary-button" type="submit">Add note</button>
+              </form>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Recent work</p>
+                <h2>Latest drafts</h2>
+              </div>
+              <button class="text-button" data-jump="captions">View all</button>
+            </div>
+            <div id="latestCaptions" class="caption-list empty-space"></div>
+          </section>
+        </section>
+
+        <section id="profile" class="view">
+          <form id="profileForm" class="panel form profile-grid">
+            <label>
+              Practice name
+              <input id="practiceName" type="text" placeholder="Brightline Dental Studio" />
+            </label>
+            <label>
+              Specialty
+              <select id="specialty">
+                <option value="">Select specialty</option>
+                <option>Dentistry</option>
+                <option>Orthodontics</option>
+                <option>Dermatology</option>
+                <option>Pediatrics</option>
+                <option>Family Medicine</option>
+                <option>Other medical</option>
+              </select>
+            </label>
+            <label>
+              Location
+              <input id="location" type="text" placeholder="Austin, TX" />
+            </label>
+            <label>
+              Tone
+              <select id="tone">
+                <option value="">Select tone</option>
+                <option>Friendly</option>
+                <option>Professional</option>
+                <option>Fun</option>
+              </select>
+            </label>
+            <label class="wide">
+              Posting topics
+              <input id="topics" type="text" placeholder="whitening, Invisalign, patient tips, new technology" />
+            </label>
+            <label class="wide">
+              Voice sample
+              <textarea id="voiceSample" rows="9" placeholder="Paste old captions, patient emails, newsletters, or other writing here."></textarea>
+            </label>
+            <div class="form-actions wide">
+              <button class="primary-button" type="submit">Save profile</button>
+              <span id="profileSaved" class="save-state"></span>
+            </div>
+          </form>
+        </section>
+
+        <section id="knowledge" class="view">
+          <div class="workspace-grid">
+            <form id="noteForm" class="panel form">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">New note</p>
+                  <h2>Practice memory</h2>
+                </div>
+              </div>
+              <textarea id="noteContent" rows="10" placeholder="Dropped by the front desk: patients keep asking if teeth whitening hurts. Our answer is usually: mild sensitivity can happen, we adjust strength, and we check gum health first."></textarea>
+              <button class="primary-button" type="submit">Save note</button>
+            </form>
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="eyebrow">Saved</p>
+                  <h2>Note feed</h2>
+                </div>
+              </div>
+              <div id="noteFeed" class="note-feed empty-space"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="captions" class="view">
+          <div class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Drafts and scheduled</p>
+                <h2>Caption library</h2>
+              </div>
+              <div class="segmented" role="tablist" aria-label="Caption filter">
+                <button class="active" data-filter="all" type="button">All</button>
+                <button data-filter="draft" type="button">Draft</button>
+                <button data-filter="scheduled" type="button">Scheduled</button>
+              </div>
+            </div>
+            <div id="captionLibrary" class="caption-list empty-space"></div>
+          </div>
+        </section>
+
+        <section id="settings" class="view">
+          <form id="settingsForm" class="panel form settings-form">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Postiz</p>
+                <h2>Scheduling connection</h2>
+              </div>
+              <span id="postizStatus" class="status-pill">Disconnected</span>
+            </div>
+            <label>
+              Postiz API key
+              <input id="postizKey" type="password" placeholder="pstz_..." />
+            </label>
+            <label>
+              Default account
+              <select id="defaultAccount"></select>
+            </label>
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Save settings</button>
+              <button id="fetchAccounts" class="secondary-button" type="button">Fetch accounts</button>
+              <span id="settingsSaved" class="save-state"></span>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <template id="captionTemplate">
+      <article class="caption-card">
+        <div class="caption-meta">
+          <span class="status-pill"></span>
+          <time></time>
+        </div>
+        <p class="caption-content"></p>
+        <div class="caption-actions">
+          <button class="secondary-button copy-caption" type="button">Copy</button>
+          <button class="secondary-button schedule-caption" type="button">Schedule</button>
+          <button class="danger-button delete-caption" type="button">Delete</button>
+        </div>
+        <form class="schedule-form">
+          <input class="schedule-date" type="date" />
+          <input class="schedule-time" type="time" />
+          <select class="schedule-account"></select>
+          <button class="primary-button" type="submit">Confirm</button>
+        </form>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
